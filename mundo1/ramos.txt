@@ -1,0 +1,13 @@
+/home/godzera/projetos-python/mundo 1/
+├── aula 4
+│   ├── desafio1.py
+│   ├── desafio2.py
+│   ├── desafio3.py
+│   ├── notes.txt
+│   ├── test1.py
+│   └── test2.py
+├── aula 5
+├── ramos.txt
+└── zen-python.txt
+
+3 directories, 8 files

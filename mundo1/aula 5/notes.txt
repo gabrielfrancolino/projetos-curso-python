@@ -1,0 +1,1 @@
+A aula 5 foi focada apenas na instalação do Pycharm uma IDE do python.
